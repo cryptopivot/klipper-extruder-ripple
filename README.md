@@ -97,9 +97,15 @@ TUNING_TOWER COMMAND=EXTRUDER_RIPPLE PARAMETER=PERCENT START=0 STEP_DELTA=2 STEP
 
 Now every 3 mm adds 2 percent: 0 at the bottom, 12 at 18 mm, 24 at 36 mm. Keep this box under 45 mm tall, because above 30 percent the add-on refuses and the print stops with an error.
 
+This one is harder to see than print 1, because the grain fades out slowly and comes back slowly. Find where the dashes disappear coming from the bottom, then where they come back near the top, and take the middle. A straight-on photo with the lamp from the side helps. A percent or two beside the best is hard to see, so don't chase it.
+
+![Our own second box: least grain at 12 to 14 percent](docs/finder-box-2.jpg)
+
+This is our Voron's second box, printed with the 150 degrees from the first one. By eye we weren't sure. Measured in the photo, 12 and 14 percent had the least grain. Our own number, found earlier with other cubes, is 13.1.
+
 Put your two numbers into `printer.cfg`, take the lines out of your start code, and restart.
 
-> We've printed the first box ourselves, on the Voron. The second one is checked step by step in Klipper's dry run, but not printed yet. If you print them, tell us how it went.
+> We've printed both boxes ourselves, on the Voron, and they came out close to the numbers from our special cubes. If you print them, tell us how it went.
 
 ### Fine tuning
 
