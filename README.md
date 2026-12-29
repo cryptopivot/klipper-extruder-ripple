@@ -80,7 +80,11 @@ The degrees now change every 3 mm of height:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Degrees | 0 | 30 | 60 | 90 | 120 | 150 | 180 | 210 | 240 | 270 | 300 | 330 |
 
-Hold the box under one lamp and tilt it until the grain jumps out. **Find the worst band first**, that's easier. The best one should be about 180 degrees away from it. If the smooth band sits between two, take the number in the middle. If all bands look the same, your grain has another cause.
+Hold the box under one lamp and tilt it until the grain jumps out. **Look for the smooth band.** It's narrow and stands out. The rough part is wide and looks much the same all over. If the smooth part sits between two bands, take the number in the middle. If all bands look the same, your grain has another cause.
+
+![Our own box: the smooth band is 15 to 18 mm up, at 150 degrees](docs/finder-box.jpg)
+
+This is our Voron's box. The band at 150 was the smoothest, to the eye and in three photos. Our own number, found earlier with other cubes, is 143.4, so the box lands close enough to start with.
 
 ### Print 2: the percent
 
@@ -95,7 +99,7 @@ Now every 3 mm adds 2 percent: 0 at the bottom, 12 at 18 mm, 24 at 36 mm. Keep t
 
 Put your two numbers into `printer.cfg`, take the lines out of your start code, and restart.
 
-> We found our own numbers with special cubes and photos, before we had this recipe. The recipe is checked step by step in Klipper's dry run, but we haven't printed it ourselves yet. If you do, tell us how it went.
+> We've printed the first box ourselves, on the Voron. The second one is checked step by step in Klipper's dry run, but not printed yet. If you print them, tell us how it went.
 
 ### Fine tuning
 
