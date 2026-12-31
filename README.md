@@ -42,7 +42,7 @@ repeat in mm = 4 x rotation_distance / gear_ratio / full_steps_per_rotation x 2.
 
 ## Install
 
-You need Klipper v0.13.0-196 (August 11, 2025) or newer, a TMC driver on the extruder that Klipper talks to (UART or SPI), and gcc on the Pi. We run it on v0.13.0-745. Other versions, and forks like Kalico, are not tested.
+You need Klipper v0.13.0-196 (August 11, 2025) or newer, a TMC driver on the extruder that Klipper talks to (UART or SPI), and gcc on the Pi. We run it on v0.14.0-20, and on v0.13.0-745 before that. Other versions, and forks like Kalico, are not tested.
 
 ```
 cd ~

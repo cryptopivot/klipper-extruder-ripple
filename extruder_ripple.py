@@ -224,6 +224,9 @@ class ExtruderRipple:
         self.pending = []
         self.last_key = None
         self.is_active = False
+        self.section_name = config.get_name()
+        self.printer.register_event_handler("klippy:connect",
+                                            self._hide_section)
         self.printer.register_event_handler("klippy:connect",
                                             self._handle_connect)
         self.printer.register_event_handler("klippy:disconnect",
@@ -236,6 +239,15 @@ class ExtruderRipple:
             gcode.register_mux_command("EXTRUDER_RIPPLE", "STEPPER", None,
                                        self.cmd_EXTRUDER_RIPPLE,
                                        desc=self.cmd_EXTRUDER_RIPPLE_help)
+    # KlipperScreen takes every config section whose name starts with
+    # "extruder" for an extruder, and would show a second one (T1) for this
+    # one.  So it is left out of the config that Klipper shows to screens
+    def _hide_section(self):
+        try:
+            configfile = self.printer.lookup_object('configfile')
+            configfile.status_raw_config.pop(self.section_name, None)
+        except Exception:
+            logging.exception("extruder_ripple: could not hide the section")
     def _target(self):
         if not self.enabled:
             return ()
